@@ -14,7 +14,6 @@ This project integrates:
 
 - **Celonis EMS** for Process Mining and Interactive Dashboarding
 - **Python** for Data Cleaning, Feature Engineering, and Machine Learning
-- **IBM Qiskit** for Quantum Machine Learning experimentation
 - **Jupyter Notebook** for model development and evaluation
 
 The result is a complete sustainability analytics solution that provides both descriptive and predictive insights into corporate travel.
